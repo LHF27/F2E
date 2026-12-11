@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import SeparationOfConcerns from './modules/01-separation-of-concerns/SeparationOfConcerns.vue'
+import SeparationOfConcerns from './modules/001-separation-of-concerns/SeparationOfConcerns.vue'
 
 const demos = {
   '01-separation-of-concerns': SeparationOfConcerns,
